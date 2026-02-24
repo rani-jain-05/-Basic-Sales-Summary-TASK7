@@ -1,0 +1,10 @@
+product,category,total_quantity,total_revenue,num_transactions
+Laptop,Electronics,50,44999.5,7
+Standing Desk,Furniture,26,11699.74,4
+Desk Chair,Furniture,34,6799.66,8
+Monitor,Electronics,10,2999.9,3
+Mouse,Electronics,60,1799.3999999999999,10
+Desk Lamp,Furniture,40,1599.6000000000001,7
+Printer Paper,Office Supplies,31,774.6899999999999,5
+Pen Set,Office Supplies,10,129.9,2
+Notebook,Office Supplies,22,109.78000000000002,4

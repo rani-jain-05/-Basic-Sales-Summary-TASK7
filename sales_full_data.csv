@@ -1,0 +1,51 @@
+id,product,category,quantity,price,sale_date,region,sales_person
+24,Laptop,Electronics,2,899.99,2026-02-22,North,Bob Smith
+7,Notebook,Office Supplies,1,4.99,2026-02-21,East,Bob Smith
+11,Notebook,Office Supplies,1,4.99,2026-02-21,South,David Lee
+12,Mouse,Electronics,10,29.99,2026-02-19,North,David Lee
+17,Mouse,Electronics,8,29.99,2026-02-14,South,Carol Davis
+21,Mouse,Electronics,6,29.99,2026-02-13,West,David Lee
+35,Printer Paper,Office Supplies,3,24.99,2026-02-12,North,Carol Davis
+16,Desk Chair,Furniture,1,199.99,2026-02-10,North,Carol Davis
+38,Desk Chair,Furniture,10,199.99,2026-02-09,Central,Emma Wilson
+44,Desk Chair,Furniture,1,199.99,2026-02-08,Central,Emma Wilson
+46,Desk Lamp,Furniture,7,39.99,2026-02-07,West,Carol Davis
+3,Notebook,Office Supplies,10,4.99,2026-02-02,East,Alice Johnson
+10,Mouse,Electronics,8,29.99,2026-02-02,West,Carol Davis
+26,Monitor,Electronics,2,299.99,2026-02-02,Central,Carol Davis
+20,Laptop,Electronics,6,899.99,2026-02-01,West,David Lee
+39,Pen Set,Office Supplies,6,12.99,2026-01-29,West,Emma Wilson
+31,Desk Chair,Furniture,4,199.99,2026-01-26,East,David Lee
+32,Desk Lamp,Furniture,7,39.99,2026-01-25,West,David Lee
+14,Desk Lamp,Furniture,5,39.99,2026-01-23,Central,Alice Johnson
+6,Mouse,Electronics,10,29.99,2026-01-20,North,Bob Smith
+19,Standing Desk,Furniture,5,449.99,2026-01-18,East,Carol Davis
+36,Mouse,Electronics,4,29.99,2026-01-15,West,Alice Johnson
+43,Laptop,Electronics,7,899.99,2026-01-14,Central,Bob Smith
+47,Printer Paper,Office Supplies,9,24.99,2026-01-13,Central,Bob Smith
+50,Laptop,Electronics,9,899.99,2026-01-13,South,Alice Johnson
+2,Printer Paper,Office Supplies,7,24.99,2026-01-11,East,Emma Wilson
+9,Printer Paper,Office Supplies,3,24.99,2026-01-10,Central,Bob Smith
+25,Standing Desk,Furniture,6,449.99,2026-01-07,South,Emma Wilson
+33,Desk Lamp,Furniture,8,39.99,2026-01-06,West,Bob Smith
+1,Desk Lamp,Furniture,1,39.99,2026-01-05,North,Emma Wilson
+28,Desk Chair,Furniture,3,199.99,2026-01-02,East,Carol Davis
+18,Mouse,Electronics,3,29.99,2025-12-31,East,Bob Smith
+34,Laptop,Electronics,10,899.99,2025-12-30,East,Alice Johnson
+37,Monitor,Electronics,4,299.99,2025-12-28,West,David Lee
+5,Laptop,Electronics,10,899.99,2025-12-26,Central,Alice Johnson
+23,Laptop,Electronics,6,899.99,2025-12-22,South,David Lee
+42,Mouse,Electronics,3,29.99,2025-12-19,East,Alice Johnson
+29,Standing Desk,Furniture,9,449.99,2025-12-18,North,Carol Davis
+4,Notebook,Office Supplies,10,4.99,2025-12-17,Central,David Lee
+15,Printer Paper,Office Supplies,9,24.99,2025-12-07,North,David Lee
+49,Desk Chair,Furniture,7,199.99,2025-12-07,Central,Emma Wilson
+45,Mouse,Electronics,1,29.99,2025-12-06,West,Carol Davis
+40,Pen Set,Office Supplies,4,12.99,2025-12-01,North,Emma Wilson
+41,Desk Chair,Furniture,4,199.99,2025-12-01,Central,Carol Davis
+30,Desk Lamp,Furniture,3,39.99,2025-11-28,North,Carol Davis
+8,Mouse,Electronics,7,29.99,2025-11-26,Central,Alice Johnson
+13,Standing Desk,Furniture,6,449.99,2025-11-26,South,David Lee
+22,Desk Lamp,Furniture,9,39.99,2025-11-26,South,Alice Johnson
+27,Desk Chair,Furniture,4,199.99,2025-11-26,West,David Lee
+48,Monitor,Electronics,4,299.99,2025-11-26,East,Emma Wilson
